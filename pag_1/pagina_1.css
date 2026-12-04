@@ -1,0 +1,122 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+div, nav, footer {
+    border: 1px solid black;
+}
+
+
+.a {
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+    /* margin-bottom: 20px; */
+}
+
+
+.div2 {
+    display: flex;
+    justify-content: right;
+}
+
+#section1 {
+    display: flex;
+}
+
+.growitem {
+    flex-grow: 1;
+    flex-basis: 0;
+}
+
+.section2 {
+    display: flex;
+}
+
+.tini {
+    flex-grow: 1;
+    flex-basis: 0;
+}
+button {
+    height: 50px;
+    width: 100px;
+    color: rgb(0, 0, 0);
+    background-color: rgb(186, 185, 185);
+    font-size: 20px;
+}
+button:hover {
+    background-color: rgb(255, 80, 197);
+    color: rgb(186, 185, 185);
+}
+nav, footer {
+    background-color: rgb(186, 185, 185);
+}
+footer {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: nowrap;
+	justify-content: space-between;
+	align-items: flex-end;
+	align-content: flex-end;
+    margin-top: auto;
+}
+.logo img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.menu-toggle,
+.menu-button {
+    display: none;
+}
+.menu-links {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+body {
+  padding: 25px;
+  background-color: white;
+  color: black;
+  font-size: 25px;
+}
+.dark-mode {
+  background-color: black;
+  color: white;
+}
+@media screen and (max-width: 650px) {
+    .a {
+        justify-content: space-between;
+        position: relative;
+        flex-wrap: wrap;
+    }
+    .menu-button {
+        display: flex;
+        margin-left: auto;
+        align-items: center;
+        justify-content: center;
+        width: 100px;
+        height: 50px;
+        background-color: rgb(186, 185, 185);
+        cursor: pointer;
+    }
+    .menu-links {
+        display: none;
+        flex-basis: 100%;
+        flex-direction: column;
+        gap: 8px;
+        padding-top: 10px;
+    }
+    .menu-toggle:checked ~ .menu-links {
+        display: flex;
+    }
+    .menu-links a,
+    .menu-links button {
+        width: 100%;
+    }
+    .menu-links button {
+        height: 45px;
+    }
+}
