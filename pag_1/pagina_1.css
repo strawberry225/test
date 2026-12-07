@@ -100,7 +100,7 @@ body {
         width: 100px;
         height: 50px;
         background-color: rgb(186, 185, 185);
-        cursor: pointer;
+        /* cursor: pointer; */
     }
     .menu-links {
         display: none;
