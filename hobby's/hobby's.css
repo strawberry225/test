@@ -3,37 +3,28 @@ body {
     flex-direction: column;
     min-height: 100vh;
 }
-div, nav, footer {
+ nav, footer {
     border: 1px solid black;
 }
-
-
 .a {
     display: flex;
     justify-content: space-around;
     padding: 10px;
-    /* margin-bottom: 20px; */
 }
-
-
 .div2 {
     display: flex;
     justify-content: right;
 }
-
 #section1 {
     display: flex;
 }
-
 .growitem {
     flex-grow: 1;
     flex-basis: 0;
 }
-
 .section2 {
     display: flex;
 }
-
 .tini {
     flex-grow: 1;
     flex-basis: 0;
@@ -100,7 +91,6 @@ body {
         width: 100px;
         height: 50px;
         background-color: rgb(186, 185, 185);
-        /* cursor: pointer; */
     }
     .menu-links {
         display: none;
@@ -119,4 +109,12 @@ body {
     .menu-links button {
         height: 45px;
     }
+}
+.timebox {
+	display: flex;
+	flex-direction: row;
+	flex-wrap: nowrap;
+	justify-content: flex-start;
+	align-items: center;
+	align-content: space-around;
 }

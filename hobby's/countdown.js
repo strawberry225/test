@@ -1,4 +1,3 @@
-
 const targetDate = new Date("december 18, 2026 12:00:00").getTime();
 
 function timer() {
@@ -12,9 +11,9 @@ function timer() {
 
     console.log(days + "d " + hours + "h " + minutes + "m " + seconds + "s ");
 
-    document.getElementById("days").innerHTML = days;
-    document.getElementById("hours").innerHTML = hours;
-    document.getElementById("minutes").innerHTML = minutes;
-    document.getElementById("seconds").innerHTML = seconds;
+    document.getElementById("days").innerHTML = days + "d" + " ";
+    document.getElementById("hours").innerHTML = hours + "h" + " ";
+    document.getElementById("minutes").innerHTML = minutes + "m" + " ";
+    document.getElementById("seconds").innerHTML = seconds + "s" + " ";
 }
 setInterval(timer, 500);

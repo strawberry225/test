@@ -3,7 +3,7 @@ body {
     flex-direction: column;
     min-height: 100vh;
 }
-div, nav, footer {
+nav, footer, .div3, .div4, .div5 {
     border: 1px solid black;
 }
 nav{
